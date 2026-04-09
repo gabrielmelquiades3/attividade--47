@@ -27,7 +27,7 @@
     }
 
     .btn-primary {
-      background-color: #09008ab2;
+      background-color: #3639ffb2;
       color: #fff;
       border: none;
     }
@@ -40,8 +40,9 @@
 
     .mensagem {
       font-size: 13px;
-      color: green;
-      margin-top: 10px;
+      color: rgb(0, 0, 0);
+      margin-top: 14px;
+      text-align: center;
     }
 
     @media (max-width: 600px) {

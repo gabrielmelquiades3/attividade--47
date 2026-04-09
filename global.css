@@ -139,7 +139,22 @@ button {
   background: #3f4cfa;
 }
 
+#butaofacalogin {
+ background: #000000;
+  width: 100%; 
+  max-width: 100px;
+  padding: 12px;
+  margin: 19px auto;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
 
+#butaofacalogin:hover {
+  background: #3f4cfa;
+}
 
 #senha{
     font-weight: bold;
